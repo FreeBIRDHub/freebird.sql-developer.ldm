@@ -1,0 +1,18 @@
+{
+  "schema_version": 2,
+  "smcubes_standard": "2.0",
+  "root_module_id": "freebird.sql-developer.ldm",
+  "publication_release": "v1.3.0",
+  "dependency_resolution": "recursive",
+  "modules": [
+    {
+      "module_id": "freebird.sql-developer.ldm",
+      "version": "v1.3.0",
+      "path": ".",
+      "dependency_types": {
+        "references": [],
+        "derived_from": []
+      }
+    }
+  ]
+}

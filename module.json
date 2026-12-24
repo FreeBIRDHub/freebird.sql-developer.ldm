@@ -1,0 +1,129 @@
+{
+  "module_id": "freebird.sql-developer.ldm",
+  "module_type": "sqldeveloper_csv",
+  "version": "v1.3.0",
+  "publication_release": "v1.3.0",
+  "smcubes_standard": "2.0",
+  "description": "BIRD's logical data model (LDM and ELDM, BIRD 6.8.1, November 2026 release) as SQL Developer CSVs, with its links to the input layer 6.8.1: what BIRDBench's LDM import reads, e.g. to draw the LDM discriminator tree.",
+  "dependency_types": {
+    "references": [],
+    "derived_from": []
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.sql-developer.ldm",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "source": {
+    "publication": "BIRD November 2026 release, (E)LDM 6.8.1 (REL_RD20260301_CT202610291646)",
+    "file": "https://www.ecb.europa.eu/stats/ecb_statistics/co-operation_and_standards/reporting/html/BIRD__E_LDM_SQL_developer_files_6_8_1.zip",
+    "input_layer_links": "the BIRD website's metadata export of the same release (https://bird.ecb.europa.eu, 11 December 2026)",
+    "format": "SQL Developer Data Modeler design (XML), converted to the CSVs SQL Developer's reports write"
+  },
+  "notes": [
+    "The ECB publishes the LDM only as a SQL Developer Data Modeler design; these CSVs are read from it.",
+    "The SQL Developer files of 6.8.1 hold no input layer model, so the input layer links (DM_Mappings.csv) come from the release's LDM to IL lineage (cube links and their item links) in the BIRD website's metadata export of the same release (https://bird.ecb.europa.eu, 11 December 2026)."
+  ],
+  "artefacts": [
+    {
+      "source_file": "resources/ldm/DM_AVT.csv",
+      "output_file": "resources/ldm/DM_AVT.csv",
+      "artefact_type": "sqldeveloper_csv",
+      "semantic_type": "dm_avt",
+      "row_selector": "whole file",
+      "rows_expected": 27749,
+      "rows_written": 27749,
+      "sha256": "db3efc5d3b9352d4be0dca46d412464a0f16180b70421b46904733c9ee907d7e"
+    },
+    {
+      "source_file": "resources/ldm/DM_Attributes.csv",
+      "output_file": "resources/ldm/DM_Attributes.csv",
+      "artefact_type": "sqldeveloper_csv",
+      "semantic_type": "dm_attributes",
+      "row_selector": "whole file",
+      "rows_expected": 3362,
+      "rows_written": 3362,
+      "sha256": "9fc9d68ee99cf8e0480e9b85cebeaab53fbfd1dd96ed4c0ec50b65529f018d8c"
+    },
+    {
+      "source_file": "resources/ldm/DM_Classification_Types.csv",
+      "output_file": "resources/ldm/DM_Classification_Types.csv",
+      "artefact_type": "sqldeveloper_csv",
+      "semantic_type": "dm_classification_types",
+      "row_selector": "whole file",
+      "rows_expected": 27,
+      "rows_written": 27,
+      "sha256": "882335cc3e69fb0bc994868ac76e934c181198f884b2bd51b9c6ae77e60a9455"
+    },
+    {
+      "source_file": "resources/ldm/DM_Domain_AVT.csv",
+      "output_file": "resources/ldm/DM_Domain_AVT.csv",
+      "artefact_type": "sqldeveloper_csv",
+      "semantic_type": "dm_domain_avt",
+      "row_selector": "whole file",
+      "rows_expected": 10806,
+      "rows_written": 10806,
+      "sha256": "6b812d9c1029abb1eb832a60434ee3a8f3c0e796ebd3fb930394af0c9dee08cc"
+    },
+    {
+      "source_file": "resources/ldm/DM_Domains.csv",
+      "output_file": "resources/ldm/DM_Domains.csv",
+      "artefact_type": "sqldeveloper_csv",
+      "semantic_type": "dm_domains",
+      "row_selector": "whole file",
+      "rows_expected": 559,
+      "rows_written": 559,
+      "sha256": "1259a23f83591ee273b0397db9d08e6a64ea53fc0aea352d79acbd7f78034e8f"
+    },
+    {
+      "source_file": "resources/ldm/DM_Entities.csv",
+      "output_file": "resources/ldm/DM_Entities.csv",
+      "artefact_type": "sqldeveloper_csv",
+      "semantic_type": "dm_entities",
+      "row_selector": "whole file",
+      "rows_expected": 751,
+      "rows_written": 751,
+      "sha256": "040c382517eba412b0374290e68199e0e6a73fb58e23d4c5f764d6ba4c4a452a"
+    },
+    {
+      "source_file": "resources/ldm/DM_Logical_To_Native.csv",
+      "output_file": "resources/ldm/DM_Logical_To_Native.csv",
+      "artefact_type": "sqldeveloper_csv",
+      "semantic_type": "dm_logical_to_native",
+      "row_selector": "whole file",
+      "rows_expected": 1020,
+      "rows_written": 1020,
+      "sha256": "12d024e9a3168fb607d11eefcef02c4605ae4a096335b98c2fc7daf83efbb75d"
+    },
+    {
+      "source_file": "resources/ldm/DM_Mappings.csv",
+      "output_file": "resources/ldm/DM_Mappings.csv",
+      "artefact_type": "sqldeveloper_csv",
+      "semantic_type": "dm_mappings",
+      "row_selector": "whole file",
+      "rows_expected": 6772,
+      "rows_written": 6772,
+      "sha256": "251489dfc82492ec7a2737dcc052b114fd9ab77bdd35e67df9898994857a197e"
+    },
+    {
+      "source_file": "resources/ldm/DM_Relations.csv",
+      "output_file": "resources/ldm/DM_Relations.csv",
+      "artefact_type": "sqldeveloper_csv",
+      "semantic_type": "dm_relations",
+      "row_selector": "whole file",
+      "rows_expected": 678,
+      "rows_written": 678,
+      "sha256": "93f0b4da8332e70513b86817b65eec018afdf4205e788ec4010e6a45582a72a3"
+    },
+    {
+      "source_file": "resources/ldm/arcs.csv",
+      "output_file": "resources/ldm/arcs.csv",
+      "artefact_type": "sqldeveloper_csv",
+      "semantic_type": "arcs",
+      "row_selector": "whole file",
+      "rows_expected": 470,
+      "rows_written": 470,
+      "sha256": "ff5ed3cba39d47e044fd1098bcdd2dfd2ca5f99ba87ee3e16ff64c1901bf6467"
+    }
+  ]
+}
